@@ -1,0 +1,5 @@
+{
+  "name": "VibeCheck AI",
+  "description": "Analyzes pasted conversations to detect emotional tone and relationship status, then generates contextually appropriate reply suggestions.",
+  "requestFramePermissions": []
+}
